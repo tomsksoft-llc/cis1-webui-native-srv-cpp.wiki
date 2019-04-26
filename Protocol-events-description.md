@@ -369,7 +369,7 @@ Group can be: "user", "admin"
         "params": [
             {
                 "name": string,
-                "value": string,
+                "value": string
             }
         ]
     }
