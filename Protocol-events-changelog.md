@@ -1,3 +1,12 @@
+### 29.04.19 13:00 add refresh events
+* 77 - refresh project list request
+* 78 - refresh project list response
+* 79 - refresh project request
+* 80 - refresh project response
+* 81 - refresh job request
+* 82 - refresh job response
+* 83 - refresh build request
+* 84 - refresh build response
 ### 21.04.19 12:00 fix typo
 Field `transanction` renamed to `transaction` in every message.
 ### 20.04.19 15:15 update field naming
