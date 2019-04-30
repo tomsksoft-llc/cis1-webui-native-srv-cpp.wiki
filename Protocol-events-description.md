@@ -448,7 +448,8 @@ Group can be: "user", "admin"
     "eventId": 77,
     "transactionId": int,
     "data": {
-        "path": string
+        "path": string,
+        "recursive": bool
     }
 }
 ```
