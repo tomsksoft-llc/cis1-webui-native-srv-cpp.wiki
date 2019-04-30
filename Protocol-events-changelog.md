@@ -7,6 +7,7 @@
 * 82 - refresh job response
 * 83 - refresh build request
 * 84 - refresh build response
+
 to
 * 77 - cis refresh request
 * 78 - cis refresh response
