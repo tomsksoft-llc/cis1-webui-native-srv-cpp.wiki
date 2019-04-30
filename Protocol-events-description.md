@@ -441,13 +441,14 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Refresh project list
+### Cis refresh
 **Request:**
 ```javascript
 {
     "eventId": 77,
     "transactionId": int,
     "data": {
+        "path": string
     }
 }
 ```
@@ -455,72 +456,6 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 78,
-    "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
-}
-```
-### Refresh project
-**Request:**
-```javascript
-{
-    "eventId": 79,
-    "transactionId": int,
-    "data": {
-        "project": string
-    }
-}
-```
-**Response:**
-```javascript
-{
-    "eventId": 80,
-    "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
-}
-```
-### Refresh job
-**Request:**
-```javascript
-{
-    "eventId": 81,
-    "transactionId": int,
-    "data": {
-        "project": string,
-        "job": string
-    }
-}
-```
-**Response:**
-```javascript
-{
-    "eventId": 82,
-    "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
-}
-```
-### Refresh build
-**Request:**
-```javascript
-{
-    "eventId": 83,
-    "transactionId": int,
-    "data": {
-        "project": string,
-        "job": string,
-        "build": string
-    }
-}
-```
-**Response:**
-```javascript
-{
-    "eventId": 84,
     "transactionId": int,
     "data": {
         "errorMessage": string
