@@ -1,3 +1,6 @@
+### 30.04.19 12:00 replace refresh events with single one
+* 77 - cis refresh request
+* 78 - cis refresh response
 ### 29.04.19 13:00 add refresh events
 * 77 - refresh project list request
 * 78 - refresh project list response
