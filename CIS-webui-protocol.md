@@ -51,11 +51,5 @@ Default transaction id for notification is 0
         74 - rename job response
         75 - get build info request
         76 - get build info response
-        77 - refresh project list request
-        78 - refresh project list response
-        79 - refresh project request
-        80 - refresh project response
-        81 - refresh job request
-        82 - refresh job response
-        83 - refresh build request
-        84 - refresh build response
+        77 - cis refresh request
+        78 - cis refresh response
