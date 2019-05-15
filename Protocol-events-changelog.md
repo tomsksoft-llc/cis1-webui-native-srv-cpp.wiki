@@ -1,11 +1,11 @@
 ### 15.05.19 18:00 add events for fs interacting
 New events
-    79 - remove fs entry request
-    80 - remove fs entry response
-    81 - move fs entry request
-    82 - move fs entry response
-    83 - new directory request
-    84 - new directory response
+* 79 - remove fs entry request
+* 80 - remove fs entry response
+* 81 - move fs entry request
+* 82 - move fs entry response
+* 83 - new directory request
+* 84 - new directory response
 
 Event "refresh cis" renamed to "refresh fs entry"
 ### 30.04.19 12:00 replace refresh events with single one
