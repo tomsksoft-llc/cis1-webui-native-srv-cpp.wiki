@@ -441,7 +441,7 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Cis refresh
+### Refresh fs entry
 **Request:**
 ```javascript
 {
@@ -457,6 +457,70 @@ Group can be: "user", "admin"
 ```javascript
 {
     "eventId": 78,
+    "transactionId": int,
+    "data": {
+        "errorMessage": string
+    }
+}
+```
+### Remove fs entry
+**Request:**
+```javascript
+{
+    "eventId": 79,
+    "transactionId": int,
+    "data": {
+        "path": string
+    }
+}
+```
+**Response:**
+```javascript
+{
+    "eventId": 80,
+    "transactionId": int,
+    "data": {
+        "errorMessage": string
+    }
+}
+```
+### Move fs entry
+**Request:**
+```javascript
+{
+    "eventId": 81,
+    "transactionId": int,
+    "data": {
+        "oldPath": string,
+        "newPath": string
+    }
+}
+```
+**Response:**
+```javascript
+{
+    "eventId": 82,
+    "transactionId": int,
+    "data": {
+        "errorMessage": string
+    }
+}
+```
+### New directory
+**Request:**
+```javascript
+{
+    "eventId": 81,
+    "transactionId": int,
+    "data": {
+        "path": string
+    }
+}
+```
+**Response:**
+```javascript
+{
+    "eventId": 82,
     "transactionId": int,
     "data": {
         "errorMessage": string
