@@ -51,5 +51,11 @@ Default transaction id for notification is 0
         74 - rename job response
         75 - get build info request
         76 - get build info response
-        77 - cis refresh request
-        78 - cis refresh response
+        77 - refresh fs entry request
+        78 - refresh fs entry response
+        79 - remove fs entry request
+        80 - remove fs entry response
+        81 - move fs entry request
+        82 - move fs entry response
+        83 - new directory request
+        84 - new directory response
