@@ -1,3 +1,7 @@
+### 16.05.19 15:45 remove redundant events
+Removed events
+* 73 - rename job request
+* 74 - rename job response
 ### 15.05.19 18:00 add events for fs interacting
 New events
 * 79 - remove fs entry request
