@@ -386,29 +386,6 @@ Group can be: "user", "admin"
     }
 }
 ```
-### Rename job
-**Request:**
-```javascript
-{
-    "eventId": 73,
-    "transactionId": int,
-    "data": {
-        "project": string,
-        "oldName": string,
-        "newName": string
-    }
-}
-```
-**Response:**
-```javascript
-{
-    "eventId": 74,
-    "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
-}
-```
 ### Get build info
 **Request:**
 ```javascript
