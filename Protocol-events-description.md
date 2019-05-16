@@ -510,7 +510,7 @@ Group can be: "user", "admin"
 **Request:**
 ```javascript
 {
-    "eventId": 81,
+    "eventId": 83,
     "transactionId": int,
     "data": {
         "path": string
@@ -520,7 +520,7 @@ Group can be: "user", "admin"
 **Response:**
 ```javascript
 {
-    "eventId": 82,
+    "eventId": 84,
     "transactionId": int,
     "data": {
         "errorMessage": string
