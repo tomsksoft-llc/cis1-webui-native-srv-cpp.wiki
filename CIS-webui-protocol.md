@@ -47,8 +47,6 @@ Default transaction id for notification is 0
         70 - get job info response
         71 - run job request
         72 - run job response
-        73 - rename job request
-        74 - rename job response
         75 - get build info request
         76 - get build info response
         77 - refresh fs entry request
