@@ -38,6 +38,10 @@ Default transaction id for notification is 0
         18 - disable/enable user response
         19 - generate user APIAccessSecretKey request
         20 - generate user APIAccessSecretKey response
+        21 - get user APIAccessSecretKey request
+        22 - get user APIAccessSecretKey response
+        23 - remove user APIAccessSecretKey request
+        24 - remove user APIAccessSecretKey response
     65-128: project events
         65 - get project list request
         66 - get project list response
