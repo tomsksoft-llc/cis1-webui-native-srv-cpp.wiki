@@ -258,6 +258,49 @@ Group can be: "user", "admin"
     }
 }
 ```
+### Get user APIAccessSecretKey
+**Request:**
+```javascript
+{
+    "eventId": 21,
+    "transactionId": int,
+    "data": {
+        "username": string,
+    }
+}
+```
+**Response:**
+```javascript
+{
+    "eventId": 22,
+    "transactionId": int,
+    "data": {
+        "APIAccessSecretKey": string,
+        "errorMessage": string
+    }
+}
+```
+### Remove user APIAccessSecretKey
+**Request:**
+```javascript
+{
+    "eventId": 23,
+    "transactionId": int,
+    "data": {
+        "username": string,
+    }
+}
+```
+**Response:**
+```javascript
+{
+    "eventId": 24,
+    "transactionId": int,
+    "data": {
+        "errorMessage": string
+    }
+}
+```
 ## CIS events
 ### Get project list
 **Request:**
