@@ -1,3 +1,9 @@
+### 21.05.19 11:20 add events for APIAccessSecretKey management
+New events
+* 21 - get user APIAccessSecretKey request
+* 22 - get user APIAccessSecretKey response
+* 23 - remove user APIAccessSecretKey request
+* 24 - remove user APIAccessSecretKey response
 ### 16.05.19 15:45 remove redundant events
 Removed events
 * 73 - rename job request
