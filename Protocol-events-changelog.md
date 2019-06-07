@@ -1,3 +1,16 @@
+### 07.06.19 09:30 update fs info
+New events
+* 85 - list directory request
+* 86 - list directory response
+Updated events
+| Event Id | Changes |
+| --- | --- |
+| 68 | field `files` renamed to `fs_entries` |
+|   | add field `directory` in `fs_entries` values |
+| 70 | field `files` renamed to `fs_entries` |
+|   | add field `directory` in `fs_entries` values |
+| 76 | field `artifacts` renamed to `fs_entries` |
+|   | add field `directory` in `fs_entries` values |
 ### 21.05.19 11:20 add events for APIAccessSecretKey management
 New events
 * 21 - get user APIAccessSecretKey request
