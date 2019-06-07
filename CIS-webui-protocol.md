@@ -61,3 +61,5 @@ Default transaction id for notification is 0
         82 - move fs entry response
         83 - new directory request
         84 - new directory response
+        85 - list directory request
+        86 - list directory response
