@@ -343,10 +343,11 @@ Group can be: "user", "admin"
     "eventId": 68,
     "transactionId": int,
     "data": {
-        "files": [
+        "fs_entries": [
             {
                 "name": string,
                 "binary": bool,
+                "directory": bool,
                 "link": string
             }
         ],
@@ -377,10 +378,11 @@ Group can be: "user", "admin"
     "eventId": 70,
     "transactionId": int,
     "data": {
-        "files": [
+        "fs_entries": [
             {
                 "name": string,
                 "binary": bool,
+                "directory": bool,
                 "link": string
             }
         ],
@@ -450,10 +452,11 @@ Group can be: "user", "admin"
     "data": {
         "status": int,
         "date": "YYYY-MM-DD HH:MM:SS",
-        "artifacts": [
+        "fs_entries": [
             {
                 "name": string,
                 "binary": bool,
+                "directory": bool,
                 "link": string
             }
         ],
@@ -543,6 +546,35 @@ Group can be: "user", "admin"
     "eventId": 84,
     "transactionId": int,
     "data": {
+        "errorMessage": string
+    }
+}
+```
+### List directory
+**Request:**
+```javascript
+{
+    "eventId": 85,
+    "transactionId": int,
+    "data": {
+        "path": string
+    }
+}
+```
+**Response:**
+```javascript
+{
+    "eventId": 86,
+    "transactionId": int,
+    "data": {
+        "fs_entries": [
+            {
+                "name": string,
+                "binary": bool,
+                "directory": bool,
+                "link": string
+            }
+        ],
         "errorMessage": string
     }
 }
