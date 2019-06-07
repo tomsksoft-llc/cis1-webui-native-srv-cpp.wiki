@@ -4,6 +4,7 @@ New events
 * 86 - list directory response
 
 Updated events
+
 | Event Id | Changes |
 | --- | --- |
 | 68 | field `files` renamed to `fs_entries` |
