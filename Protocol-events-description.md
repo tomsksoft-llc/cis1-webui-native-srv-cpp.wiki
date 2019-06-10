@@ -579,3 +579,49 @@ Group can be: "user", "admin"
     }
 }
 ```
+### Add cis cron
+**Request:**
+```javascript
+{
+    "eventId": 87,
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string,
+        "cron_expr": string
+    }
+}
+```
+**Response:**
+```javascript
+{
+    "eventId": 88,
+    "transactionId": int,
+    "data": {
+        "errorMessage": string
+    }
+}
+```
+### Remove cis cron
+**Request:**
+```javascript
+{
+    "eventId": 89,
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string,
+        "cron_expr": string
+    }
+}
+```
+**Response:**
+```javascript
+{
+    "eventId": 90,
+    "transactionId": int,
+    "data": {
+        "errorMessage": string
+    }
+}
+```
