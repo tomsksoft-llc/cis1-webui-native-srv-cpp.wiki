@@ -42,7 +42,7 @@ Default transaction id for notification is 0
         22 - get user APIAccessSecretKey response
         23 - remove user APIAccessSecretKey request
         24 - remove user APIAccessSecretKey response
-    65-128: project events
+    65-128: cis events
         65 - get project list request
         66 - get project list response
         67 - get project info request
@@ -63,3 +63,7 @@ Default transaction id for notification is 0
         84 - new directory response
         85 - list directory request
         86 - list directory response
+        87 - add cis cron request
+        88 - add cis cron response
+        89 - remove cis cron request
+        90 - remove cis cron response
