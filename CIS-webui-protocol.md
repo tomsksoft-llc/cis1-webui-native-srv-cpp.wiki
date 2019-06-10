@@ -67,3 +67,5 @@ Default transaction id for notification is 0
         88 - add cis cron response
         89 - remove cis cron request
         90 - remove cis cron response
+        91 - list cis cron request
+        92 - list cis cron response
