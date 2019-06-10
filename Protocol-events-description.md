@@ -625,3 +625,31 @@ Group can be: "user", "admin"
     }
 }
 ```
+### List cis cron
+**Request:**
+```javascript
+{
+    "eventId": 91,
+    "transactionId": int,
+    "data": {
+        "mask": string
+    }
+}
+```
+**Response:**
+```javascript
+{
+    "eventId": 92,
+    "transactionId": int,
+    "data": {
+        "entries": [
+            {
+                "project": string,
+                "job": string,
+                "cron_expr": string
+            }
+        ],
+        "errorMessage": string
+    }
+}
+```
