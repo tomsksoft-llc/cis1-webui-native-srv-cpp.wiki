@@ -1,3 +1,10 @@
+### 07.06.19 09:30 add cis cron management
+New events
+* 87 - add cis cron request
+* 88 - add cis cron response
+* 87 - remove cis cron request
+* 88 - remove cis cron response
+
 ### 07.06.19 09:30 update fs info
 New events
 * 85 - list directory request
