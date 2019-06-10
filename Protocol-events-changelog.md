@@ -1,3 +1,8 @@
+### 10.06.19 13:55 add list cis cron
+New events
+* 91 - list cis cron request
+* 92 - list cis cron response
+
 ### 10.06.19 11:15 add cis cron management
 New events
 * 87 - add cis cron request
