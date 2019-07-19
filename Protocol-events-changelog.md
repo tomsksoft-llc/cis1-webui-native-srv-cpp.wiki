@@ -1,3 +1,6 @@
+### 19.07.19 18:00 move all errorMessage outside of data member
+Updated events: all
+
 ### 19.07.19 14:05 add path to fs_entries
 Updated events: 68, 70, 76, 86
 
