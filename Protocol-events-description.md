@@ -7,9 +7,8 @@ No `eventId` field and no `data` field
 {
     "eventId": -1,
     "transactionId": 0,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ## User events
@@ -34,9 +33,9 @@ Fields `login` and `pass` are plaintext
     "transactionId": int,
     "data": {
         "token": string,
-        "group": string,
-        "errorMessage": string
-    }
+        "group": string
+    },
+    "errorMessage": string
 }
 ```
 ### Authenticate by token
@@ -56,9 +55,9 @@ Fields `login` and `pass` are plaintext
     "eventId": 4,
     "transactionId": int,
     "data": {
-        "group": string,
-        "errorMessage": string
-    }
+        "group": string
+    },
+    "errorMessage": string
 }
 ```
 ### Logout
@@ -77,9 +76,8 @@ Fields `login` and `pass` are plaintext
 {
     "eventId": 6,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### Change password
@@ -99,9 +97,8 @@ Fields `login` and `pass` are plaintext
 {
     "eventId": 8,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### Get user list
@@ -129,9 +126,9 @@ Group can be: "user", "admin"
                 "disabled": bool,
                 "APIAccessSecretKey": string
             }
-        ],
-        "errorMessage": string
-    }
+        ]
+    },
+    "errorMessage": string
 }
 ```
 ### Get user permissions
@@ -158,9 +155,9 @@ Group can be: "user", "admin"
                 "write": bool,
                 "execute": bool
             }
-        ],
-        "errorMessage": string
-    }
+        ]
+    },
+    "errorMessage": string
 }
 ```
 ### Set user permissions
@@ -187,9 +184,8 @@ Group can be: "user", "admin"
 {
     "eventId": 14,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### Change group
@@ -209,9 +205,8 @@ Group can be: "user", "admin"
 {
     "eventId": 16,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### Disable user
@@ -231,9 +226,8 @@ Group can be: "user", "admin"
 {
     "eventId": 18,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### Generate user APIAccessSecretKey
@@ -253,9 +247,9 @@ Group can be: "user", "admin"
     "eventId": 20,
     "transactionId": int,
     "data": {
-        "APIAccessSecretKey": string,
-        "errorMessage": string
-    }
+        "APIAccessSecretKey": string
+    },
+    "errorMessage": string
 }
 ```
 ### Get user APIAccessSecretKey
@@ -275,9 +269,9 @@ Group can be: "user", "admin"
     "eventId": 22,
     "transactionId": int,
     "data": {
-        "APIAccessSecretKey": string,
-        "errorMessage": string
-    }
+        "APIAccessSecretKey": string
+    },
+    "errorMessage": string
 }
 ```
 ### Remove user APIAccessSecretKey
@@ -296,9 +290,8 @@ Group can be: "user", "admin"
 {
     "eventId": 24,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ## CIS events
@@ -321,9 +314,9 @@ Group can be: "user", "admin"
             {
                 "name": string,
             }
-        ],
-        "errorMessage": string
-    }
+        ]
+    },
+    "errorMessage": string
 }
 ```
 ### Get project info
@@ -356,9 +349,9 @@ Group can be: "user", "admin"
             {
                 "name": string,
             }
-        ],
-        "errorMessage": string
-    }
+        ]
+    },
+    "errorMessage": string
 }
 ```
 ### Get job info
@@ -400,9 +393,9 @@ Group can be: "user", "admin"
                 "status": int,
                 "date": "YYYY-MM-DD HH:MM:SS"
             }
-        ],
-        "errorMessage": string
-    }
+        ]
+    },
+    "errorMessage": string
 }
 ```
 ### Run job
@@ -428,9 +421,8 @@ Group can be: "user", "admin"
 {
     "eventId": 72,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### Get build info
@@ -462,9 +454,9 @@ Group can be: "user", "admin"
                 "path": string,
                 "link": string
             }
-        ],
-        "errorMessage": string
-    }
+        ]
+    },
+    "errorMessage": string
 }
 ```
 ### Refresh fs entry
@@ -484,9 +476,8 @@ Group can be: "user", "admin"
 {
     "eventId": 78,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### Remove fs entry
@@ -505,9 +496,8 @@ Group can be: "user", "admin"
 {
     "eventId": 80,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### Move fs entry
@@ -527,9 +517,8 @@ Group can be: "user", "admin"
 {
     "eventId": 82,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### New directory
@@ -548,9 +537,8 @@ Group can be: "user", "admin"
 {
     "eventId": 84,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### List directory
@@ -578,9 +566,9 @@ Group can be: "user", "admin"
                 "path": string,
                 "link": string
             }
-        ],
-        "errorMessage": string
-    }
+        ]
+    },
+    "errorMessage": string
 }
 ```
 ### Add cis cron
@@ -601,9 +589,8 @@ Group can be: "user", "admin"
 {
     "eventId": 88,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### Remove cis cron
@@ -624,9 +611,8 @@ Group can be: "user", "admin"
 {
     "eventId": 90,
     "transactionId": int,
-    "data": {
-        "errorMessage": string
-    }
+    "data": {},
+    "errorMessage": string
 }
 ```
 ### List cis cron
@@ -652,8 +638,8 @@ Group can be: "user", "admin"
                 "job": string,
                 "cron_expr": string
             }
-        ],
-        "errorMessage": string
-    }
+        ]
+    },
+    "errorMessage": string
 }
 ```
