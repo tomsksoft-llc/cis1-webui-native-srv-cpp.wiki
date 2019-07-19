@@ -5,11 +5,12 @@
     "transactionId": int,
     "data": {
         ...
-    }
+    },
+    "errorMessage": string
 }
 ```
 
-If any error happen then "errorMessage" in "data" must be non-empty string
+If any error happen then "errorMessage" must be non-empty string
 
 Default transaction id for notification is 0
 
