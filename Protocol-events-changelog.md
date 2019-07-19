@@ -1,3 +1,6 @@
+### 19.07.19 14:05 add path to fs_entries
+Updated events: 68, 70, 76, 86
+
 ### 10.06.19 13:55 add list cis cron
 New events
 * 91 - list cis cron request
