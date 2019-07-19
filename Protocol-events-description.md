@@ -348,6 +348,7 @@ Group can be: "user", "admin"
                 "name": string,
                 "binary": bool,
                 "directory": bool,
+                "path": string,
                 "link": string
             }
         ],
@@ -383,6 +384,7 @@ Group can be: "user", "admin"
                 "name": string,
                 "binary": bool,
                 "directory": bool,
+                "path": string,
                 "link": string
             }
         ],
@@ -457,6 +459,7 @@ Group can be: "user", "admin"
                 "name": string,
                 "binary": bool,
                 "directory": bool,
+                "path": string,
                 "link": string
             }
         ],
@@ -572,6 +575,7 @@ Group can be: "user", "admin"
                 "name": string,
                 "binary": bool,
                 "directory": bool,
+                "path": string,
                 "link": string
             }
         ],
