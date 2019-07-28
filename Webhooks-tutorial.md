@@ -5,5 +5,5 @@
    * `webhook_request_body` - path to body of request (if job accept this parameter, then job should move or delete file)
 3. Make webhook in `github` or `gitlab`:
    * create new webhook
-   * choose events which you want to receive (remember that any event except `push` will set `webhook_event_type` to `unknown`
+   * choose events which you want to receive (remember that any event except `push` will set `webhook_event_type` to `unknown`)
    * set url: `http://${address}/users/${username}/webhooks/${platform}/${project}/${job}?${arg1}=${val1}&${argn}=${valn}`
