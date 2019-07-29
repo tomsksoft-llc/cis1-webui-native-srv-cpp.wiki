@@ -1,3 +1,6 @@
+### 29.07.19 11:00 add fs_entries to `get project list response` event
+Updated events: 66
+
 ### 19.07.19 18:00 move all errorMessage outside of data member
 Updated events: all
 
