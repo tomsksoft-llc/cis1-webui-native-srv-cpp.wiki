@@ -317,7 +317,8 @@ Group can be: "user", "admin"
                 "directory": bool,
                 "path": string,
                 "link": string
-            },
+            }
+        ],
         "projects":[
             {
                 "name": string,
