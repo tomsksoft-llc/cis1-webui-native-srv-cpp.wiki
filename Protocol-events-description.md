@@ -310,6 +310,14 @@ Group can be: "user", "admin"
     "eventId": 66,
     "transactionId": int,
     "data": {
+        "fs_entries": [
+            {
+                "name": string,
+                "binary": bool,
+                "directory": bool,
+                "path": string,
+                "link": string
+            },
         "projects":[
             {
                 "name": string,
