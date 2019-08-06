@@ -1,3 +1,4 @@
+### Authenticate by login/pass
 **Request:**
 
 ```javascript
@@ -34,7 +35,47 @@
 {
     "event": "system.error",
     "transactionId": int,
-    "data": {}
+    "data": {},
+    "errorMessage": string
+}
+```
+### Authenticate by token
+**Request:**
+
+```javascript
+{
+    "event": "auth.token",
+    "transactionId": int,
+    "data": {
+        "token": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "auth.success",
+    "transactionId": int,
+    "data": {
+        "group": string,
+        "token": string
+    }
+}
+```
+```javascript
+{
+    "event": "auth.error.wrong_credentials",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "system.error",
+    "transactionId": int,
+    "data": {},
     "errorMessage": string
 }
 ```
