@@ -241,6 +241,42 @@
     }
 }
 ```
+### Run job
+**Request:**
+
+```javascript
+{
+    "eventId": "cis.job.run",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string,
+        "params": [
+            {
+                "name": string,
+                "value": string
+            }
+        ]
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.job.run.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.job.error.invalid_params",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
 ```javascript
 {
     "event": "user.permissions.error.access_denied",
