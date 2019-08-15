@@ -369,3 +369,240 @@
     },
     "errorMessage": string
 }
+```
+### List fs entry
+**Request:**
+
+```javascript
+{
+    "event": "fs.entry.list",
+    "transactionId": int,
+    "data": {
+        "path": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "fs.entry.list.success",
+    "transactionId": int,
+    "data": {
+        "fs_entries": [
+            {
+                "name": string,
+                "binary": bool,
+                "directory": bool,
+                "path": string,
+                "link": string
+            }
+        ]
+    }
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.invalid_path",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.doesnt_exist",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+### Refresh fs entry
+**Request:**
+
+```javascript
+{
+    "event": "fs.entry.refresh",
+    "transactionId": int,
+    "data": {
+        "path": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "fs.entry.refresh.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.invalid_path",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.doesnt_exist",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+### New directory
+**Request:**
+
+```javascript
+{
+    "event": "fs.entry.new_dir",
+    "transactionId": int,
+    "data": {
+        "path": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "fs.entry.new_dir.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.invalid_path",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.cant_create_dir",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+### Remove fs entry
+**Request:**
+
+```javascript
+{
+    "event": "fs.entry.remove",
+    "transactionId": int,
+    "data": {
+        "path": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "fs.entry.remove.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.invalid_path",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.doesnt_exist",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+### Move fs entry
+**Request:**
+
+```javascript
+{
+    "event": "fs.entry.move",
+    "transactionId": int,
+    "data": {
+        "oldPath": string,
+        "newPath": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "fs.entry.move.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.invalid_path",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.cant_move",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
