@@ -196,3 +196,67 @@
     "errorMessage": string
 }
 ```
+### Get job info
+**Request:**
+
+```javascript
+{
+    "event": "cis.job.info",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.job.info.success",
+    "transactionId": int,
+    "data": {
+        "fs_entries": [
+            {
+                "name": string,
+                "binary": bool,
+                "directory": bool,
+                "path": string,
+                "link": string
+            }
+        ],
+        "params": [
+            {
+                "name": string,
+                "value": string
+            }
+        ],
+        "builds": [
+            {
+                "name": string,
+                "status": int,
+                "date": string
+            }
+        ]
+    }
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "cis.job.error.doesnt_exist",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string
+    },
+    "errorMessage": string
+}
+```
