@@ -136,7 +136,7 @@
         ],
         "projects": [
             {
-                "name": string,
+                "name": string
             }
         ]
     }
