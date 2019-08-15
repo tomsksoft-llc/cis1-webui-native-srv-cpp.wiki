@@ -241,6 +241,25 @@
     }
 }
 ```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "cis.job.error.doesnt_exist",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string
+    },
+    "errorMessage": string
+}
+```
 ### Run job
 **Request:**
 
@@ -296,3 +315,57 @@
     "errorMessage": string
 }
 ```
+### Get build info
+**Request:**
+
+```javascript
+{
+    "event": "cis.build.info",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string,
+        "build": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.build.info.success",
+    "transactionId": int,
+    "data": {
+        "status": int,
+        "date": string,
+        "fs_entries": [
+            {
+                "name": string,
+                "binary": bool,
+                "directory": bool,
+                "path": string,
+                "link": string
+            }
+        ]
+    }
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "cis.build.error.doesnt_exist",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string,
+        "build": string
+    },
+    "errorMessage": string
+}
