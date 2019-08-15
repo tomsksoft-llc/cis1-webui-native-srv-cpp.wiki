@@ -107,3 +107,38 @@
     "data": {},
     "errorMessage": string
 }
+```
+### Get CIS project list
+**Request:**
+
+```javascript
+{
+    "event": "cis.project_list.get",
+    "transactionId": int,
+    "data": {}
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.project_list.get.success",
+    "transactionId": int,
+    "data": {
+        "fs_entries": [
+            {
+                "name": string,
+                "binary": bool,
+                "directory": bool,
+                "path": string,
+                "link": string
+            }
+        ],
+        "projects": [
+            {
+                "name": string,
+            }
+        ]
+    }
+}
+```
