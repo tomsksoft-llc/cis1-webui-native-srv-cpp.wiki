@@ -128,7 +128,7 @@
         "fs_entries": [
             {
                 "name": string,
-                "binary": bool,
+                "binary": bool,    //not implemented yet, always false
                 "directory": bool,
                 "path": string,
                 "link": string
