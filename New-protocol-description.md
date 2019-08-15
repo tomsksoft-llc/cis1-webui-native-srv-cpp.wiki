@@ -79,3 +79,31 @@
     "errorMessage": string
 }
 ```
+### Logout
+**Request:**
+
+```javascript
+{
+    "event": "auth.logout",
+    "transactionId": int,
+    "data": {
+        "token": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "auth.logout_success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "auth.error.wrong_credentials",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
