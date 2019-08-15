@@ -142,3 +142,57 @@
     }
 }
 ```
+### Get project info
+**Request:**
+
+```javascript
+{
+    "event": "cis.project.info",
+    "transactionId": int,
+    "data": {
+        "project": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.project.info.success",
+    "transactionId": int,
+    "data": {
+        "fs_entries": [
+            {
+                "name": string,
+                "binary": bool,    //not implemented yet, always false
+                "directory": bool,
+                "path": string,
+                "link": string
+            }
+        ],
+        "jobs": [
+            {
+                "name": string
+            }
+        ]
+    }
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "cis.project.error.doesnt_exist",
+    "transactionId": int,
+    "data": {
+        "project": string
+    },
+    "errorMessage": string
+}
+```
