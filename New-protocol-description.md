@@ -131,12 +131,9 @@
                 "binary": bool,    //not implemented yet, always false
                 "directory": bool,
                 "path": string,
-                "link": string
-            }
-        ],
-        "projects": [
-            {
-                "name": string
+                "link": string,
+                "metainfo_type": "none" | "project",
+                "metainfo": null | {}
             }
         ]
     }
@@ -167,12 +164,9 @@
                 "binary": bool,    //not implemented yet, always false
                 "directory": bool,
                 "path": string,
-                "link": string
-            }
-        ],
-        "jobs": [
-            {
-                "name": string
+                "link": string,
+                "metainfo_type": "none" | "job",
+                "metainfo": null | {}
             }
         ]
     }
@@ -222,20 +216,18 @@
                 "binary": bool,
                 "directory": bool,
                 "path": string,
-                "link": string
+                "link": string,
+                "metainfo_type": "none" | "build",
+                "metainfo": null | {
+                    "status": int,
+                    "date": string
+                }
             }
         ],
         "params": [
             {
                 "name": string,
                 "value": string
-            }
-        ],
-        "builds": [
-            {
-                "name": string,
-                "status": int,
-                "date": string
             }
         ]
     }
@@ -344,7 +336,9 @@
                 "binary": bool,
                 "directory": bool,
                 "path": string,
-                "link": string
+                "link": string,
+                "metainfo_type": "none",
+                "metainfo": null
             }
         ]
     }
@@ -395,7 +389,9 @@
                 "binary": bool,
                 "directory": bool,
                 "path": string,
-                "link": string
+                "link": string,
+                "metainfo_type": "none",
+                "metainfo": null
             }
         ]
     }
