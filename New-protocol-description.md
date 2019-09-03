@@ -108,6 +108,199 @@
     "errorMessage": string
 }
 ```
+### List users
+**Request:**
+
+```javascript
+{
+    "event": "user.list",
+    "transactionId": int,
+    "data": {}
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "user.list.success",
+    "transactionId": int,
+    "data": {
+        "users": [
+            {
+                "username": string,
+                "email": string,
+                "group": string,
+                "disabled": bool,
+                "APIAccessSecretKey": string
+            }
+        ]
+    }
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+### Change user password
+**Request:**
+
+```javascript
+{
+    "event": "user.auth.change_pass",
+    "transactionId": int,
+    "data": {
+        "oldPass": string,
+        "newPass" string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "user.auth.change_pass.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.auth.error.pass_doesnt_match",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.auth.error.pass_too_short",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+### Ban user
+**Request:**
+
+```javascript
+{
+    "event": "user.auth.ban",
+    "transactionId": int,
+    "data": {
+        "username": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "user.auth.ban.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.auth.error.user_not_found",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+### Unban user
+**Request:**
+
+```javascript
+{
+    "event": "user.auth.unban",
+    "transactionId": int,
+    "data": {
+        "username": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "user.auth.unban.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.auth.error.user_not_found",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+### Change user group
+**Request:**
+
+```javascript
+{
+    "event": "user.group.change",
+    "transactionId": int,
+    "data": {
+        "username": string,
+        "group": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "user.group.change.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.auth.error.user_not_found",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.auth.error.group_not_found",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
 ### Get CIS project list
 **Request:**
 
