@@ -301,6 +301,105 @@
     "errorMessage": string
 }
 ```
+### Get user permissions [unimplemented]
+**Request:**
+
+```javascript
+{
+    "event": "user.permission.get",
+    "transactionId": int,
+    "data": {
+        "username": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "user.permission.get.success",
+    "transactionId": int,
+    "data": {
+        "permissions": [
+            {
+                "project": string,
+                "read": bool,
+                "write": bool,
+                "execute": bool
+            }
+        ]
+    }
+}
+```
+```javascript
+{
+    "event": "user.auth.error.user_not_found",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+### Set user permissions [unimplemented]
+**Request:**
+
+```javascript
+{
+    "event": "user.permission.set",
+    "transactionId": int,
+    "data": {
+        "username": string,
+        "permissions": [
+            {
+                "project": string,
+                "read": bool,
+                "write": bool,
+                "execute": bool
+            }
+        ]
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "user.permission.set.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.invalid_permissions",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.auth.error.user_not_found",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
 ### Get CIS project list
 **Request:**
 
