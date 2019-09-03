@@ -108,7 +108,7 @@
     "errorMessage": string
 }
 ```
-### List users
+### List users [unimplemented]
 **Request:**
 
 ```javascript
@@ -145,7 +145,7 @@
     "errorMessage": string
 }
 ```
-### Change user password
+### Change user password [unimplemented]
 **Request:**
 
 ```javascript
@@ -183,7 +183,7 @@
     "errorMessage": string
 }
 ```
-### Ban user
+### Ban user [unimplemented]
 **Request:**
 
 ```javascript
@@ -220,7 +220,7 @@
     "errorMessage": string
 }
 ```
-### Unban user
+### Unban user [unimplemented]
 **Request:**
 
 ```javascript
@@ -257,7 +257,7 @@
     "errorMessage": string
 }
 ```
-### Change user group
+### Change user group [unimplemented]
 **Request:**
 
 ```javascript
