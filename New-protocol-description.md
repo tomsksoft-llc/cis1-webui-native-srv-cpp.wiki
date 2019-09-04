@@ -400,6 +400,131 @@
     "errorMessage": string
 }
 ```
+
+### Get APIAccessKey [unimplemented]
+**Request:**
+
+```javascript
+{
+    "event": "user.api_key.get",
+    "transactionId": int,
+    "data": {
+        "username": string
+    }
+}
+```
+**Possible responses:**
+```javascript
+{
+    "event": "user.api_key.get.success",
+    "transactionId": int,
+    "data": {
+        "APIAccessSecretKey": string
+    }
+}
+```
+```javascript
+{
+    "event": "user.auth.error.user_not_found",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
+### Generate APIAccessKey [unimplemented]
+**Request:**
+
+```javascript
+{
+    "event": "user.api_key.generate",
+    "transactionId": int,
+    "data": {
+        "username": string
+    }
+}
+```
+**Possible responses:**
+```javascript
+{
+    "event": "user.api_key.generate.success",
+    "transactionId": int,
+    "data": {
+        "APIAccessSecretKey": string
+    }
+}
+```
+```javascript
+{
+    "event": "user.api_key.already_exist",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.auth.error.user_not_found",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
+### Remove APIAccessKey [unimplemented]
+**Request:**
+
+```javascript
+{
+    "event": "user.api_key.remove",
+    "transactionId": int,
+    "data": {
+        "username": string
+    }
+}
+```
+**Possible responses:**
+```javascript
+{
+    "event": "user.api_key.remove.success",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.auth.error.user_not_found",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
 ### Get CIS project list
 **Request:**
 
