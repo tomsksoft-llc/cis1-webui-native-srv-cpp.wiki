@@ -504,13 +504,122 @@
 {
     "event": "user.api_key.remove.success",
     "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.auth.error.user_not_found",
+    "transactionId": int,
     "data": {},
     "errorMessage": string
 }
 ```
 ```javascript
 {
-    "event": "user.auth.error.user_not_found",
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
+### Get cron list [unimplemented]
+**Request:**
+
+```javascript
+{
+    "event": "cis.cron.list",
+    "transactionId": int,
+    "data": {
+        "mask": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.cron.list.success",
+    "transactionId": int,
+    "data": {
+        "entries": [
+            {
+                "project": string,
+                "job": string,
+                "cron_expr": string
+            }
+        ]
+    }
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
+### Add cron [unimplemented]
+**Request:**
+
+```javascript
+{
+    "event": "cis.cron.add",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string,
+        "cron_expr": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.cron.add.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
+### Remove cron [unimplemented]
+**Request:**
+
+```javascript
+{
+    "event": "cis.cron.remove",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string,
+        "cron_expr": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.cron.remove.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "cis.cron.doesnt_exist",
     "transactionId": int,
     "data": {},
     "errorMessage": string
