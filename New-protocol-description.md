@@ -587,6 +587,14 @@
 ```
 ```javascript
 {
+    "event": "cis.cron.error.invalid_expression",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
     "event": "user.permissions.error.access_denied",
     "transactionId": int,
     "data": {},
