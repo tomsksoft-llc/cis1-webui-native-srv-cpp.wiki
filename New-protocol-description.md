@@ -791,7 +791,7 @@
 
 ```javascript
 {
-    "eventId": "cis.job.run",
+    "event": "cis.job.run",
     "transactionId": int,
     "data": {
         "project": string,
