@@ -1,4 +1,4 @@
-1. Generate APIAccessSecretKey with `19` event in old protocol or with 'user.api_key.generate' event in new protocol. It can be done by user itself or by administrator
+1. Generate APIAccessSecretKey with `19` event in old protocol or with `user.api_key.generate` event in new protocol. It can be done by user itself or by administrator
 2. Make a job which will handle webhook. Job can access any parameters from query string and three additional parameters:
    * `webhook_query_string` - query string itself
    * `webhook_event_type` - type of event (currently can be `push` or `unknown`)
