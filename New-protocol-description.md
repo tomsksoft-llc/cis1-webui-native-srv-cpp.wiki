@@ -816,7 +816,7 @@
 ```
 ```javascript
 {
-    "event": "user.job.error.invalid_params",
+    "event": "cis.job.error.invalid_params",
     "transactionId": int,
     "data": {},
     "errorMessage": string
