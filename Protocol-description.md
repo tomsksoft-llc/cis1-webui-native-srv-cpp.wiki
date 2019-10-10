@@ -108,7 +108,7 @@
     "errorMessage": string
 }
 ```
-### List users [unimplemented]
+### List users
 **Request:**
 
 ```javascript
@@ -145,7 +145,7 @@
     "errorMessage": string
 }
 ```
-### Change user password [unimplemented]
+### Change user password
 **Request:**
 
 ```javascript
@@ -183,7 +183,7 @@
     "errorMessage": string
 }
 ```
-### Ban user [unimplemented]
+### Ban user
 **Request:**
 
 ```javascript
@@ -220,7 +220,7 @@
     "errorMessage": string
 }
 ```
-### Unban user [unimplemented]
+### Unban user
 **Request:**
 
 ```javascript
@@ -257,7 +257,7 @@
     "errorMessage": string
 }
 ```
-### Change user group [unimplemented]
+### Change user group
 **Request:**
 
 ```javascript
@@ -301,7 +301,7 @@
     "errorMessage": string
 }
 ```
-### Get user permissions [unimplemented]
+### Get user permissions
 **Request:**
 
 ```javascript
@@ -347,7 +347,7 @@
     "errorMessage": string
 }
 ```
-### Set user permissions [unimplemented]
+### Set user permissions
 **Request:**
 
 ```javascript
@@ -401,7 +401,7 @@
 }
 ```
 
-### Get APIAccessKey [unimplemented]
+### Get APIAccessKey
 **Request:**
 
 ```javascript
@@ -440,7 +440,7 @@
 }
 ```
 
-### Generate APIAccessKey [unimplemented]
+### Generate APIAccessKey
 **Request:**
 
 ```javascript
@@ -487,7 +487,7 @@
 }
 ```
 
-### Remove APIAccessKey [unimplemented]
+### Remove APIAccessKey
 **Request:**
 
 ```javascript
@@ -524,7 +524,7 @@
 }
 ```
 
-### Get cron list [unimplemented]
+### Get cron list
 **Request:**
 
 ```javascript
@@ -562,7 +562,7 @@
 }
 ```
 
-### Add cron [unimplemented]
+### Add cron
 **Request:**
 
 ```javascript
@@ -602,7 +602,7 @@
 }
 ```
 
-### Remove cron [unimplemented]
+### Remove cron
 **Request:**
 
 ```javascript
