@@ -15,7 +15,7 @@
 
 ```javascript
 {
-    "event": "auth.success",
+    "event": "auth.login_pass.success",
     "transactionId": int,
     "data": {
         "group": string,
@@ -95,7 +95,7 @@
 
 ```javascript
 {
-    "event": "auth.logout_success",
+    "event": "auth.logout.success",
     "transactionId": int,
     "data": {}
 }
