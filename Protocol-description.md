@@ -811,7 +811,20 @@
 {
     "event": "cis.job.run.success",
     "transactionId": int,
-    "data": {}
+    "data": {
+        "session_id": string
+    }
+}
+```
+```javascript
+{
+    "event": "cis.job.finished",
+    "transactionId": int,
+    "data": {
+        "success": bool,
+        "exit_code": int,
+        "session_id": string
+    }
 }
 ```
 ```javascript
@@ -1136,3 +1149,62 @@
     "errorMessage": string
 }
 ```
+### Subscribe to cis session
+**Request:**
+
+```javascript
+{
+    "event": "cis.session.subscribe",
+    "transactionId": int,
+    "data": {
+        "session_id": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.session.log_entry",
+    "transactionId": int,
+    "data": {
+        "session_id": string,
+        "time": int,
+        "message": string
+    }
+}
+```
+```javascript
+{
+    "event": "cis.session.closed",
+    "transactionId": int,
+    "data": {
+        "session_id": string
+    }
+}
+```
+```javascript
+{
+    "event": "cis.session.not_established",
+    "transactionId": int,
+    "data": {
+        "session_id": string
+    },
+    "errorMessage": string
+}
+```
+### Subscribe to cis session
+**Request:**
+
+```javascript
+{
+    "event": "cis.session.unsubscribe",
+    "transactionId": int,
+    "data": {
+        "session_id": string
+    }
+}
+```
+**Possible responses:**
+
+-
