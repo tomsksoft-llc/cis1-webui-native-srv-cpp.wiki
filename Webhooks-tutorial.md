@@ -11,4 +11,4 @@
    * set token
 
 - Or use webhook directly e.g. with curl:
-`curl -H "X-Plain-Token: ${api_token}" -H "X-Plain-Event: push" http://${address}/users/${username}/webhooks/${platform}/${project}/${job}?${arg1}=${val1}&${argn}=${valn}`
+`curl -H "X-Plain-Token: ${api_token}" -H "X-Plain-Event: push" http://${address}/users/${username}/webhooks/plain/${project}/${job}?${arg1}=${val1}&${argn}=${valn}`
