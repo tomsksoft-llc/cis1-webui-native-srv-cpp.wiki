@@ -764,6 +764,16 @@
     "errorMessage": string
 }
 ```
+```javascript
+{
+    "event": "cis.job.already_exist",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string
+    }
+}
+```
 ### Get job info
 **Request:**
 
