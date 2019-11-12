@@ -766,7 +766,7 @@
 ```
 ```javascript
 {
-    "event": "cis.job.already_exist",
+    "event": "cis.job.error.already_exist",
     "transactionId": int,
     "data": {
         "project": string,
