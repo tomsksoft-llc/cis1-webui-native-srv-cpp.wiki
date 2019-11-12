@@ -724,6 +724,46 @@
     "errorMessage": string
 }
 ```
+### Add new job
+**Request:**
+
+```javascript
+{
+    "event": "cis.job.add",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.job.add.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "cis.project.error.doesnt_exist",
+    "transactionId": int,
+    "data": {
+        "project": string
+    },
+    "errorMessage": string
+}
+```
 ### Get job info
 **Request:**
 
