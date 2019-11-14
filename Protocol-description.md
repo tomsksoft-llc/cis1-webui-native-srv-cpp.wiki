@@ -666,8 +666,8 @@
                 "directory": bool,
                 "path": string,
                 "link": string,
-                "metainfo_type": "none" | "project",
-                "metainfo": null | {}
+                "metainfo_type": "none" || "project",
+                "metainfo": null || {}
             }
         ]
     }
@@ -699,8 +699,8 @@
                 "directory": bool,
                 "path": string,
                 "link": string,
-                "metainfo_type": "none" | "job",
-                "metainfo": null | {}
+                "metainfo_type": "none" || "job",
+                "metainfo": null || {}
             }
         ]
     }
@@ -801,8 +801,8 @@
                 "directory": bool,
                 "path": string,
                 "link": string,
-                "metainfo_type": "none" | "build",
-                "metainfo": null | {
+                "metainfo_type": "none" || "build",
+                "metainfo": null || {
                     "status": int,
                     "date": string
                 }
