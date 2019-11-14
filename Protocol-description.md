@@ -961,6 +961,59 @@
     "errorMessage": string
 }
 ```
+### Get fs entry info
+**Request:**
+
+```javascript
+{
+    "event": "fs.entry.info",
+    "transactionId": int,
+    "data": {
+        "path": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "fs.entry.info.success",
+    "transactionId": int,
+    "data": {
+        "name": string,
+        "binary": bool,
+        "directory": bool,
+        "path": string,
+        "link": string,
+        "metainfo_type": "none",
+        "metainfo": null
+    }
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.invalid_path",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.doesnt_exist",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
 ### List fs entry
 **Request:**
 
