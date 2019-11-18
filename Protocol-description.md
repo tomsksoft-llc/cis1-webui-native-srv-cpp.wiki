@@ -662,12 +662,15 @@
         "fs_entries": [
             {
                 "name": string,
-                "binary": bool,    //not implemented yet, always false
-                "directory": bool,
                 "path": string,
                 "link": string,
-                "metainfo_type": "none" || "project",
-                "metainfo": null || {}
+                "metainfo": {
+                    "type": "file" 
+                } || {
+                    "type": "directory" 
+                } || {
+                    "type": "project"
+                }
             }
         ]
     }
@@ -695,12 +698,15 @@
         "fs_entries": [
             {
                 "name": string,
-                "binary": bool,    //not implemented yet, always false
-                "directory": bool,
                 "path": string,
                 "link": string,
-                "metainfo_type": "none" || "job",
-                "metainfo": null || {}
+                "metainfo": {
+                    "type": "file" 
+                } || {
+                    "type": "directory" 
+                } || {
+                    "type": "job"
+                }
             }
         ]
     }
@@ -797,12 +803,14 @@
         "fs_entries": [
             {
                 "name": string,
-                "binary": bool,
-                "directory": bool,
                 "path": string,
                 "link": string,
-                "metainfo_type": "none" || "build",
-                "metainfo": null || {
+                "metainfo": {
+                    "type": "file" 
+                } || {
+                    "type": "directory" 
+                } || {
+                    "type": "build"
                     "status": int,
                     "date": string
                 }
@@ -812,6 +820,16 @@
             {
                 "name": string,
                 "value": string
+            }
+        ],
+        "properties": [
+            {
+                "name": string,
+                "path": string,
+                "link": string,
+                "metainfo": {
+                    "type": "file" 
+                }
             }
         ]
     }
@@ -930,12 +948,13 @@
         "fs_entries": [
             {
                 "name": string,
-                "binary": bool,
-                "directory": bool,
                 "path": string,
                 "link": string,
-                "metainfo_type": "none",
-                "metainfo": null
+                "metainfo": {
+                    "type": "file" 
+                } || {
+                    "type": "directory" 
+                }
             }
         ]
     }
@@ -1036,12 +1055,13 @@
         "fs_entries": [
             {
                 "name": string,
-                "binary": bool,
-                "directory": bool,
                 "path": string,
                 "link": string,
-                "metainfo_type": "none",
-                "metainfo": null
+                "metainfo": {
+                    "type": "file" 
+                } || {
+                    "type": "directory" 
+                }
             }
         ]
     }
