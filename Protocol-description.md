@@ -676,6 +676,82 @@
     }
 }
 ```
+### Add new project
+**Request:**
+
+```javascript
+{
+    "event": "cis.project.add",
+    "transactionId": int,
+    "data": {
+        "project": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.project.add.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "cis.project.error.already_exist",
+    "transactionId": int,
+    "data": {
+        "project": string,
+    }
+}
+```
+### Remove project
+**Request:**
+
+```javascript
+{
+    "event": "cis.project.remove",
+    "transactionId": int,
+    "data": {
+        "project": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.project.remove.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "cis.project.error.doesnt_exist",
+    "transactionId": int,
+    "data": {
+        "project": string
+    }
+}
+```
 ### Get project info
 **Request:**
 
@@ -773,6 +849,46 @@
 ```javascript
 {
     "event": "cis.job.error.already_exist",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string
+    }
+}
+```
+### Remove job
+**Request:**
+
+```javascript
+{
+    "event": "cis.job.remove",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.job.remove.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "cis.job.error.doesnt_exist",
     "transactionId": int,
     "data": {
         "project": string,
@@ -920,6 +1036,48 @@
         "job": string
     },
     "errorMessage": string
+}
+```
+### Remove build
+**Request:**
+
+```javascript
+{
+    "event": "cis.build.remove",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string,
+        "build": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "cis.build.remove.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "cis.build.error.doesnt_exist",
+    "transactionId": int,
+    "data": {
+        "project": string,
+        "job": string,
+        "build": string,
+    }
 }
 ```
 ### Get build info
