@@ -940,6 +940,7 @@
         ],
         "properties": [
             {
+                "type": "fs_entry",
                 "name": string,
                 "path": string,
                 "link": string,
