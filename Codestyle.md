@@ -5,7 +5,7 @@
 * For macro names use `UPPER_CASE_WITH_UNDERSCORES`;
 * For template parameters use `CamelCase`.
 ## Other rules
-* Always use `{}` for blocks like `for` of `if`;
+* Always use `{}` for blocks like `for` and `if`;
 * Always use `nullptr` instead of `NULL`;
 * Prefer `//` comments to `/**/`;
 * Avoid use 'using namespace' in a header file;
