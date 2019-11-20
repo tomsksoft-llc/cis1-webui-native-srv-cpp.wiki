@@ -12,12 +12,12 @@
 * Prefer `#pragma once` as include guard;
 * Line length should be less than 80. (120 in some cases);
 * Includes order:
-* * Corresponding header file;
-* * C includes;
-* * C++ includes;
-* * Boost lib includes;
-* * Other lib includes;
-* * Local file includes.
+  * Corresponding header file;
+  * C includes;
+  * C++ includes;
+  * Boost lib includes;
+  * Other lib includes;
+  * Local file includes.
 * Namespace closing bracket should have comment `// namespace name_of_namespace`;
 * Always use space for indentation;
 * Use const where possible;
