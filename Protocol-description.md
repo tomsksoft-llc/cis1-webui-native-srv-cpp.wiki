@@ -1159,12 +1159,13 @@
     "transactionId": int,
     "data": {
         "name": string,
-        "binary": bool,
-        "directory": bool,
         "path": string,
         "link": string,
-        "metainfo_type": "none",
-        "metainfo": null
+        "metainfo": {
+            "type": "file" 
+        } || {
+            "type": "directory" 
+        }
     }
 }
 ```
