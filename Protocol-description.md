@@ -1476,7 +1476,7 @@
     "errorMessage": string
 }
 ```
-### Subscribe to cis session
+### Unsubscribe from cis session
 **Request:**
 
 ```javascript
