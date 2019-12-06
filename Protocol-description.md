@@ -665,7 +665,8 @@
                 "path": string,
                 "link": string,
                 "metainfo": {
-                    "type": "file" 
+                    "type": "file",
+                    "executable": bool
                 } || {
                     "type": "directory" 
                 } || {
@@ -777,7 +778,8 @@
                 "path": string,
                 "link": string,
                 "metainfo": {
-                    "type": "file" 
+                    "type": "file",
+                    "executable": bool
                 } || {
                     "type": "directory" 
                 } || {
@@ -922,7 +924,8 @@
                 "path": string,
                 "link": string,
                 "metainfo": {
-                    "type": "file" 
+                    "type": "file",
+                    "executable": bool
                 } || {
                     "type": "directory" 
                 } || {
@@ -945,7 +948,8 @@
                 "path": string,
                 "link": string,
                 "metainfo": {
-                    "type": "file" 
+                    "type": "file",
+                    "executable": bool
                 }
             }
         ]
@@ -981,6 +985,7 @@
     "data": {
         "project": string,
         "job": string,
+        "force": bool,
         "params": [
             {
                 "name": string,
@@ -1110,7 +1115,8 @@
                 "path": string,
                 "link": string,
                 "metainfo": {
-                    "type": "file" 
+                    "type": "file",
+                    "executable": bool
                 } || {
                     "type": "directory" 
                 }
@@ -1162,7 +1168,8 @@
         "path": string,
         "link": string,
         "metainfo": {
-            "type": "file" 
+            "type": "file",
+            "executable": bool
         } || {
             "type": "directory" 
         }
@@ -1218,7 +1225,8 @@
                 "path": string,
                 "link": string,
                 "metainfo": {
-                    "type": "file" 
+                    "type": "file",
+                    "executable": bool
                 } || {
                     "type": "directory" 
                 }
