@@ -1200,6 +1200,52 @@
     "errorMessage": string
 }
 ```
+### Set fs entry executable flag
+**Request:**
+
+```javascript
+{
+    "event": "fs.entry.set_executable_flag",
+    "transactionId": int,
+    "data": {
+        "path": string,
+        "executable": bool
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "fs.entry.set_executable_flag.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.invalid_path",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "fs.entry.error.doesnt_exist",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
 ### List fs entry
 **Request:**
 
