@@ -930,7 +930,9 @@
                     "type": "directory" 
                 } || {
                     "type": "build"
-                    "status": int,
+                    "status": "success" | "in_progress" | "failed",
+                    "exit_code": int,
+                    "exit_message": string,
                     "date": string
                 }
             }
@@ -1011,8 +1013,9 @@
     "event": "cis.job.finished",
     "transactionId": int,
     "data": {
-        "success": bool,
+        "status": "success" | "failed",
         "exit_code": int,
+        "exit_message": string,
         "session_id": string
     }
 }
@@ -1107,7 +1110,9 @@
     "event": "cis.build.info.success",
     "transactionId": int,
     "data": {
-        "status": int,
+        "status": "success" | "in_progress" | "failed",
+        "exit_code": int,
+        "exit_message": string,
         "date": string,
         "fs_entries": [
             {
@@ -1507,6 +1512,7 @@
     "data": {
         "session_id": string,
         "time": int,
+        "action": string,
         "message": string
     }
 }
