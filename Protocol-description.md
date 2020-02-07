@@ -257,6 +257,51 @@
     "errorMessage": string
 }
 ```
+### Add user
+**Request:**
+```javascript
+{
+    "event": "user.auth.add",
+    "transactionId": int,
+    "data": {
+        "username": string,
+        "pass": string,
+        "email": string
+    }
+}
+```
+**Possible responses:**
+```javascript
+{
+    "event": "user.auth.add.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.auth.add.error.exists",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.auth.add.error.incorrect_credentials",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
 ### Change user group
 **Request:**
 
