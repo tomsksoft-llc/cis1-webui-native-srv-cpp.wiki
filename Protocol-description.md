@@ -306,7 +306,7 @@
 
 ```javascript
 {
-    "event": "user.permissions.get",
+    "event": "user.permissions.projects.get",
     "transactionId": int,
     "data": {
         "username": string
@@ -317,7 +317,7 @@
 
 ```javascript
 {
-    "event": "user.permissions.get.success",
+    "event": "user.permissions.projects.get.success",
     "transactionId": int,
     "data": {
         "permissions": [
@@ -352,7 +352,7 @@
 
 ```javascript
 {
-    "event": "user.permissions.set",
+    "event": "user.permissions.projects.set",
     "transactionId": int,
     "data": {
         "username": string,
@@ -371,7 +371,7 @@
 
 ```javascript
 {
-    "event": "user.permissions.set.success",
+    "event": "user.permissions.projects.set.success",
     "transactionId": int,
     "data": {}
 }
