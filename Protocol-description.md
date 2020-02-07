@@ -346,7 +346,7 @@
     "errorMessage": string
 }
 ```
-### Get user permissions
+### Get user projects permissions
 **Request:**
 
 ```javascript
@@ -392,7 +392,50 @@
     "errorMessage": string
 }
 ```
-### Set user permissions
+### Get user permissions
+**Request:**
+
+```javascript
+{
+    "event": "user.permissions.get",
+    "transactionId": int,
+    "data": {
+        "username": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "user.permissions.get.success",
+    "transactionId": int,
+    "data": {
+        "permissions": [
+            {
+                "id": string
+            }
+        ]
+    }
+}
+```
+```javascript
+{
+    "event": "user.permissions.get.error.doesnt_exist",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+### Set user projects permissions
 **Request:**
 
 ```javascript
