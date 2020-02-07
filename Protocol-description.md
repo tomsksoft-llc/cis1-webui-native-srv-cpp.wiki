@@ -1491,6 +1491,72 @@
     "errorMessage": string
 }
 ```
+### Get group permissions for all projects
+**Request:**
+
+```javascript
+{
+    "event": "group.default.permissions.get"
+    "transactionId": int,
+    "data": {
+        "group": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "group.default.permissions.get.success",
+    "transactionId": int,
+    "data": {
+        "group": string,
+        "read": bool,
+        "write": bool,
+        "executable": bool
+    }
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+### Set group permissions for all projects
+**Request:**
+
+```javascript
+{
+    "event": "group.default.permissions.set"
+    "transactionId": int,
+    "data": {
+        "group": string,
+        "read": bool,
+        "write": bool,
+        "executable": bool
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "group.default.permissions.set.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.permissions.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
 ### Subscribe to cis session
 **Request:**
 
