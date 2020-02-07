@@ -1564,6 +1564,14 @@
 ```
 ```javascript
 {
+    "event": "group.error.doesnt_exist",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
     "event": "user.permissions.error.access_denied",
     "transactionId": int,
     "data": {},
@@ -1592,6 +1600,14 @@
     "event": "group.default.permissions.set.success",
     "transactionId": int,
     "data": {}
+}
+```
+```javascript
+{
+    "event": "group.error.doesnt_exist",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
 }
 ```
 ```javascript
