@@ -675,6 +675,14 @@
 ```
 ```javascript
 {
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
     "event": "cis.cron.error.invalid_expression",
     "transactionId": int,
     "data": {},
@@ -711,6 +719,14 @@
     "event": "cis.cron.remove.success",
     "transactionId": int,
     "data": {}
+}
+```
+```javascript
+{
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
 }
 ```
 ```javascript
@@ -826,6 +842,14 @@
 ```
 ```javascript
 {
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
     "event": "user.permissions.error.access_denied",
     "transactionId": int,
     "data": {},
@@ -880,6 +904,14 @@
 ```
 ```javascript
 {
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
     "event": "user.permissions.error.access_denied",
     "transactionId": int,
     "data": {},
@@ -916,6 +948,14 @@
     "event": "cis.job.add.success",
     "transactionId": int,
     "data": {}
+}
+```
+```javascript
+{
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
 }
 ```
 ```javascript
@@ -966,6 +1006,14 @@
     "event": "cis.job.remove.success",
     "transactionId": int,
     "data": {}
+}
+```
+```javascript
+{
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
 }
 ```
 ```javascript
@@ -1048,6 +1096,14 @@
 ```
 ```javascript
 {
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
     "event": "user.permissions.error.access_denied",
     "transactionId": int,
     "data": {},
@@ -1118,6 +1174,14 @@
 ```
 ```javascript
 {
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
     "event": "user.permissions.error.access_denied",
     "transactionId": int,
     "data": {},
@@ -1156,6 +1220,14 @@
     "event": "cis.build.remove.success",
     "transactionId": int,
     "data": {}
+}
+```
+```javascript
+{
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
 }
 ```
 ```javascript
@@ -1216,6 +1288,14 @@
             }
         ]
     }
+}
+```
+```javascript
+{
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
 }
 ```
 ```javascript
@@ -1313,6 +1393,14 @@
     "event": "fs.entry.set_executable_flag.success",
     "transactionId": int,
     "data": {}
+}
+```
+```javascript
+{
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
 }
 ```
 ```javascript
@@ -1437,6 +1525,14 @@
 ```
 ```javascript
 {
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
     "event": "user.permissions.error.access_denied",
     "transactionId": int,
     "data": {},
@@ -1462,6 +1558,14 @@
     "event": "fs.entry.new_dir.success",
     "transactionId": int,
     "data": {}
+}
+```
+```javascript
+{
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
 }
 ```
 ```javascript
@@ -1511,6 +1615,14 @@
 ```
 ```javascript
 {
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
     "event": "fs.entry.error.invalid_path",
     "transactionId": int,
     "data": {},
@@ -1553,6 +1665,14 @@
     "event": "fs.entry.move.success",
     "transactionId": int,
     "data": {}
+}
+```
+```javascript
+{
+    "event": "auth.error.login_required",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
 }
 ```
 ```javascript
