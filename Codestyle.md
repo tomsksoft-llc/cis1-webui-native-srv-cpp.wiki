@@ -21,7 +21,7 @@
 * Namespace closing bracket should have comment `// namespace name_of_namespace`;
 * Always use space for indentation;
 * Use const where possible;
-* Always use `override` keyword;
-* Avoid globals;
+* Always use `override` or `final` keyword;
+* Avoid non-const globals;
 * Prefer `unique_ptr` to `shared_ptr`;
 * Prefer `++i` to `i++`;
