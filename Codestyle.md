@@ -1,7 +1,7 @@
 ## Naming convention
 * Avoid abbreviation except commonly used ones like `JSON` or `TCP`;
 * Use `snake_case` for classes, enums, namespaces, variables and constants;
-* For private member variables use `_` postfix;
+* For private member variables use `_` (underscore) postfix;
 * For macro names use `UPPER_CASE_WITH_UNDERSCORES`;
 * For template parameters use `CamelCase`.
 ## Other rules
