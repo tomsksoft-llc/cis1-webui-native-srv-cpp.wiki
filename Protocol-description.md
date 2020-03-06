@@ -6,7 +6,7 @@
     "event": "auth.login_pass",
     "transactionId": int,
     "data": {
-        "username": string,
+        "email": string,
         "pass": string
     }
 }
@@ -18,7 +18,7 @@
     "event": "auth.login_pass.success",
     "transactionId": int,
     "data": {
-        "group": string,
+        "admin": bool,
         "token": string
     }
 }
@@ -39,6 +39,7 @@
     "errorMessage": string
 }
 ```
+
 ### Authenticate by token
 **Request:**
 
@@ -58,7 +59,7 @@
     "event": "auth.success",
     "transactionId": int,
     "data": {
-        "group": string,
+        "admin": bool,
         "token": string
     }
 }
@@ -79,6 +80,7 @@
     "errorMessage": string
 }
 ```
+
 ### Logout
 **Request:**
 
@@ -108,53 +110,18 @@
     "errorMessage": string
 }
 ```
-### List users
-**Request:**
 
-```javascript
-{
-    "event": "user.list",
-    "transactionId": int,
-    "data": {}
-}
-```
-**Possible responses:**
-
-```javascript
-{
-    "event": "user.list.success",
-    "transactionId": int,
-    "data": {
-        "users": [
-            {
-                "username": string,
-                "email": string,
-                "group": string,
-                "disabled": bool,
-                "APIAccessSecretKey": string
-            }
-        ]
-    }
-}
-```
-```javascript
-{
-    "event": "user.permissions.error.access_denied",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
 ### Change user password
 **Request:**
 
 ```javascript
 {
-    "event": "user.auth.change_pass",
+    "event": "user.change_pass",
     "transactionId": int,
     "data": {
+        "email": string,
         "oldPass": string,
-        "newPass" string
+        "newPass": string
     }
 }
 ```
@@ -162,14 +129,14 @@
 
 ```javascript
 {
-    "event": "user.auth.change_pass.success",
+    "event": "user.change_pass.success",
     "transactionId": int,
     "data": {}
 }
 ```
 ```javascript
 {
-    "event": "user.auth.error.pass_doesnt_match",
+    "event": "user.error.pass_doesnt_match",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -178,311 +145,6 @@
 ```javascript
 {
     "event": "user.auth.error.pass_too_short",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-### Ban user
-**Request:**
-
-```javascript
-{
-    "event": "user.auth.ban",
-    "transactionId": int,
-    "data": {
-        "username": string
-    }
-}
-```
-**Possible responses:**
-
-```javascript
-{
-    "event": "user.auth.ban.success",
-    "transactionId": int,
-    "data": {}
-}
-```
-```javascript
-{
-    "event": "user.auth.error.user_not_found",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-```javascript
-{
-    "event": "user.permissions.error.access_denied",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-### Unban user
-**Request:**
-
-```javascript
-{
-    "event": "user.auth.unban",
-    "transactionId": int,
-    "data": {
-        "username": string
-    }
-}
-```
-**Possible responses:**
-
-```javascript
-{
-    "event": "user.auth.unban.success",
-    "transactionId": int,
-    "data": {}
-}
-```
-```javascript
-{
-    "event": "user.auth.error.user_not_found",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-```javascript
-{
-    "event": "user.permissions.error.access_denied",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-### Add user
-**Request:**
-```javascript
-{
-    "event": "user.auth.add",
-    "transactionId": int,
-    "data": {
-        "username": string,
-        "pass": string,
-        "email": string
-    }
-}
-```
-**Possible responses:**
-```javascript
-{
-    "event": "user.auth.add.success",
-    "transactionId": int,
-    "data": {}
-}
-```
-```javascript
-{
-    "event": "user.auth.add.error.exists",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-```javascript
-{
-    "event": "user.auth.add.error.incorrect_credentials",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-```javascript
-{
-    "event": "user.permissions.error.access_denied",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-### Change user group
-**Request:**
-
-```javascript
-{
-    "event": "user.group.change",
-    "transactionId": int,
-    "data": {
-        "username": string,
-        "group": string
-    }
-}
-```
-**Possible responses:**
-
-```javascript
-{
-    "event": "user.group.change.success",
-    "transactionId": int,
-    "data": {}
-}
-```
-```javascript
-{
-    "event": "user.auth.error.user_not_found",
-    "transactionId": int,
-    "data": {}
-}
-```
-```javascript
-{
-    "event": "user.auth.error.group_not_found",
-    "transactionId": int,
-    "data": {}
-}
-```
-```javascript
-{
-    "event": "user.permissions.error.access_denied",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-### Get user projects permissions
-**Request:**
-
-```javascript
-{
-    "event": "user.permissions.projects.get",
-    "transactionId": int,
-    "data": {
-        "username": string
-    }
-}
-```
-**Possible responses:**
-
-```javascript
-{
-    "event": "user.permissions.projects.get.success",
-    "transactionId": int,
-    "data": {
-        "permissions": [
-            {
-                "project": string,
-                "read": bool,
-                "write": bool,
-                "execute": bool
-            }
-        ]
-    }
-}
-```
-```javascript
-{
-    "event": "user.auth.error.user_not_found",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-```javascript
-{
-    "event": "user.permissions.error.access_denied",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-### Get user permissions
-**Request:**
-
-```javascript
-{
-    "event": "user.permissions.get",
-    "transactionId": int,
-    "data": {
-        "username": string
-    }
-}
-```
-**Possible responses:**
-
-```javascript
-{
-    "event": "user.permissions.get.success",
-    "transactionId": int,
-    "data": {
-        "permissions": [
-            {
-                "id": string
-            }
-        ]
-    }
-}
-```
-```javascript
-{
-    "event": "user.permissions.get.error.doesnt_exist",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-```javascript
-{
-    "event": "user.permissions.error.access_denied",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-### Set user projects permissions
-**Request:**
-
-```javascript
-{
-    "event": "user.permissions.projects.set",
-    "transactionId": int,
-    "data": {
-        "username": string,
-        "permissions": [
-            {
-                "project": string,
-                "read": bool,
-                "write": bool,
-                "execute": bool
-            }
-        ]
-    }
-}
-```
-**Possible responses:**
-
-```javascript
-{
-    "event": "user.permissions.projects.set.success",
-    "transactionId": int,
-    "data": {}
-}
-```
-```javascript
-{
-    "event": "user.permissions.error.invalid_permissions",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-```javascript
-{
-    "event": "user.auth.error.user_not_found",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-```javascript
-{
-    "event": "user.permissions.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -497,7 +159,7 @@
     "event": "user.api_key.get",
     "transactionId": int,
     "data": {
-        "username": string
+        "email": string
     }
 }
 ```
@@ -513,7 +175,7 @@
 ```
 ```javascript
 {
-    "event": "user.auth.error.user_not_found",
+    "event": "user.error.user_not_found",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -521,7 +183,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -536,7 +198,7 @@
     "event": "user.api_key.generate",
     "transactionId": int,
     "data": {
-        "username": string
+        "email": string
     }
 }
 ```
@@ -560,7 +222,7 @@
 ```
 ```javascript
 {
-    "event": "user.auth.error.user_not_found",
+    "event": "user.error.user_not_found",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -568,7 +230,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -583,7 +245,7 @@
     "event": "user.api_key.remove",
     "transactionId": int,
     "data": {
-        "username": string
+        "email": string
     }
 }
 ```
@@ -597,7 +259,7 @@
 ```
 ```javascript
 {
-    "event": "user.auth.error.user_not_found",
+    "event": "user.error.user_not_found",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -605,7 +267,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -643,7 +305,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -691,7 +353,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -739,7 +401,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -781,6 +443,7 @@
     }
 }
 ```
+
 ### Add new project
 **Request:**
 
@@ -804,7 +467,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -819,6 +482,7 @@
     }
 }
 ```
+
 ### Remove project
 **Request:**
 
@@ -850,7 +514,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -865,6 +529,7 @@
     }
 }
 ```
+
 ### Get project info
 **Request:**
 
@@ -912,7 +577,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -928,6 +593,7 @@
     "errorMessage": string
 }
 ```
+
 ### Add new job
 **Request:**
 
@@ -960,7 +626,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -986,6 +652,7 @@
     }
 }
 ```
+
 ### Remove job
 **Request:**
 
@@ -1018,7 +685,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -1034,6 +701,7 @@
     }
 }
 ```
+
 ### Get job info
 **Request:**
 
@@ -1104,7 +772,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -1121,6 +789,7 @@
     "errorMessage": string
 }
 ```
+
 ### Run job
 **Request:**
 
@@ -1182,7 +851,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -1199,6 +868,7 @@
     "errorMessage": string
 }
 ```
+
 ### Remove build
 **Request:**
 
@@ -1232,7 +902,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -1249,6 +919,7 @@
     }
 }
 ```
+
 ### Get build info
 **Request:**
 
@@ -1300,7 +971,7 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -1318,6 +989,7 @@
     "errorMessage": string
 }
 ```
+
 ### Get fs entry info
 **Request:**
 
@@ -1367,12 +1039,13 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
 }
 ```
+
 ### Set fs entry executable flag
 **Request:**
 
@@ -1421,12 +1094,13 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
 }
 ```
+
 ### List fs entry
 **Request:**
 
@@ -1480,12 +1154,13 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
 }
 ```
+
 ### Refresh fs entry
 **Request:**
 
@@ -1533,12 +1208,13 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
 }
 ```
+
 ### New directory
 **Request:**
 
@@ -1586,12 +1262,13 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
 }
 ```
+
 ### Remove fs entry
 **Request:**
 
@@ -1639,12 +1316,13 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
 }
 ```
+
 ### Move fs entry
 **Request:**
 
@@ -1693,94 +1371,13 @@
 ```
 ```javascript
 {
-    "event": "user.permissions.error.access_denied",
+    "event": "user.permission.error.access_denied",
     "transactionId": int,
     "data": {},
     "errorMessage": string
 }
 ```
-### Get group permissions for all projects
-**Request:**
 
-```javascript
-{
-    "event": "group.default.permissions.get"
-    "transactionId": int,
-    "data": {
-        "group": string
-    }
-}
-```
-**Possible responses:**
-
-```javascript
-{
-    "event": "group.default.permissions.get.success",
-    "transactionId": int,
-    "data": {
-        "group": string,
-        "read": bool,
-        "write": bool,
-        "executable": bool
-    }
-}
-```
-```javascript
-{
-    "event": "group.error.doesnt_exist",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-```javascript
-{
-    "event": "user.permissions.error.access_denied",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-### Set group permissions for all projects
-**Request:**
-
-```javascript
-{
-    "event": "group.default.permissions.set"
-    "transactionId": int,
-    "data": {
-        "group": string,
-        "read": bool,
-        "write": bool,
-        "executable": bool
-    }
-}
-```
-**Possible responses:**
-
-```javascript
-{
-    "event": "group.default.permissions.set.success",
-    "transactionId": int,
-    "data": {}
-}
-```
-```javascript
-{
-    "event": "group.error.doesnt_exist",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-```javascript
-{
-    "event": "user.permissions.error.access_denied",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
 ### Subscribe to cis session
 **Request:**
 
@@ -1826,6 +1423,7 @@
     "errorMessage": string
 }
 ```
+
 ### Unsubscribe from cis session
 **Request:**
 
@@ -1841,3 +1439,269 @@
 **Possible responses:**
 
 -
+
+### List users
+**Request:**
+
+```javascript
+{
+    "event": "admin.user.list",
+    "transactionId": int,
+    "data": {}
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "admin.user.list.success",
+    "transactionId": int,
+    "data": {
+        "users": [
+            {
+                "email": string,
+                "admin": bool,
+                "APIAccessSecretKey": string
+            }
+        ]
+    }
+}
+```
+```javascript
+{
+    "event": "user.permission.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
+### Add user
+**Request:**
+
+```javascript
+{
+    "event": "admin.user.add",
+    "transactionId": int,
+    "data": {
+        "email": string,
+        "pass": string,
+        "random_pass": bool,
+        "admin": bool
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "admin.user.add.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "admin.user.add.error.exists",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "admin.user.add.error.incorrect_credentials",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permission.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
+### Delete user
+**Request:**
+
+```javascript
+{
+    "event": "admin.user.delete",
+    "transactionId": int,
+    "data": {
+        "email": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "admin.user.delete.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.permission.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.error.user_not_found",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
+### Get user permissions
+**Request:**
+
+```javascript
+{
+    "event": "admin.user.permission.get",
+    "transactionId": int,
+    "data": {
+        "email": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "admin.user.permission.get.success",
+    "transactionId": int,
+    "data": {
+        "permissions": [
+            {
+                "project": string,
+                "read": bool,
+                "write": bool,
+                "execute": bool
+            }
+        ]
+    }
+}
+```
+```javascript
+{
+    "event": "user.error.user_not_found",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permission.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
+### Set user projects permissions
+**Request:**
+
+```javascript
+{
+    "event": "admin.user.permission.set",
+    "transactionId": int,
+    "data": {
+        "email": string,
+        "permissions": [
+            {
+                "project": string,
+                "read": bool,
+                "write": bool,
+                "execute": bool
+            }
+        ]
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "admin.user.permission.set.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.error.user_not_found",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.permission.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
+### Get user permissions for project
+
+### Set admin status
+**Request:**
+
+```javascript
+{
+    "event": "admin.project.permission.get",
+    "transactionId": int,
+    "data": {
+        "project": string
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "admin.project.permission.get.success",
+    "transactionId": int,
+    "data": {
+        "permissions": [
+            {
+                "email": string,
+                "read": bool,
+                "write": bool,
+                "execute": bool
+            }
+        ]
+    }
+}
+```
+```javascript
+{
+    "event": "cis.project.error.doesnt_exist",
+    "transactionId": int,
+    "data": {
+        "project": string
+    }
+}
+```
+```javascript
+{
+    "event": "user.permission.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
