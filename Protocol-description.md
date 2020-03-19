@@ -15,7 +15,7 @@
 
 ```javascript
 {
-    "event": "auth.login_pass.success",
+    "event": "auth.login.success",
     "transactionId": int,
     "data": {
         "admin": bool,
@@ -45,7 +45,7 @@
 
 ```javascript
 {
-    "event": "auth.token",
+    "event": "auth.login_token",
     "transactionId": int,
     "data": {
         "token": string
@@ -56,7 +56,7 @@
 
 ```javascript
 {
-    "event": "auth.success",
+    "event": "auth.login.success",
     "transactionId": int,
     "data": {
         "admin": bool,
@@ -137,14 +137,6 @@
 ```javascript
 {
     "event": "user.error.pass_doesnt_match",
-    "transactionId": int,
-    "data": {},
-    "errorMessage": string
-}
-```
-```javascript
-{
-    "event": "user.auth.error.pass_too_short",
     "transactionId": int,
     "data": {},
     "errorMessage": string
@@ -1460,8 +1452,8 @@
         "users": [
             {
                 "email": string,
-                "admin": bool,
-                "APIAccessSecretKey": string
+                "APIAccessSecretKey": string,
+                "admin": bool
             }
         ]
     }
@@ -1610,7 +1602,7 @@
 }
 ```
 
-### Set user projects permissions
+### Set user permissions
 **Request:**
 
 ```javascript
@@ -1657,8 +1649,6 @@
 ```
 
 ### Get user permissions for project
-
-### Set admin status
 **Request:**
 
 ```javascript
@@ -1705,3 +1695,43 @@
     "errorMessage": string
 }
 ```
+
+### Set admin status
+**Request:**
+
+```javascript
+{
+    "event": "admin.user.set_admin_status",
+    "transactionId": int,
+    "data": {
+        "email": string,
+        "admin": bool
+    }
+}
+```
+**Possible responses:**
+
+```javascript
+{
+    "event": "admin.user.set_admin_status.success",
+    "transactionId": int,
+    "data": {}
+}
+```
+```javascript
+{
+    "event": "user.permission.error.access_denied",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+```javascript
+{
+    "event": "user.error.user_not_found",
+    "transactionId": int,
+    "data": {},
+    "errorMessage": string
+}
+```
+
